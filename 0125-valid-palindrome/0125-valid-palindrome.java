@@ -6,6 +6,9 @@ class Solution {
             if(Character.isLetterOrDigit(s.charAt(i))){
                 ans.append(s.charAt(i));
             }
+
+
+            
         }
 
         int i=0,j=ans.length()-1;
