@@ -5,9 +5,7 @@ public:
                vector<int>& temp, vector<vector<int>>& ans) {
 
         if (target == 0) {
-
             ans.push_back(temp);
-            
             return;
         }
 
