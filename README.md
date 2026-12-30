@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/aryan-main027/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/aryan-main027/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aryan-main027/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aryan-main027/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aryan-main027/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/aryan-main027/DSA/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/aryan-main027/DSA/tree/master/0090-subsets-ii) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aryan-main027/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/aryan-main027/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/aryan-main027/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/aryan-main027/DSA/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryan-main027/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/aryan-main027/DSA/tree/master/1672-richest-customer-wealth) |
 | [1901-find-a-peak-element-ii](https://github.com/aryan-main027/DSA/tree/master/1901-find-a-peak-element-ii) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aryan-main027/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/aryan-main027/DSA/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/aryan-main027/DSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/aryan-main027/DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/aryan-main027/DSA/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/aryan-main027/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/aryan-main027/DSA/tree/master/0242-valid-anagram) |
@@ -321,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/aryan-main027/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/aryan-main027/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/aryan-main027/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aryan-main027/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/aryan-main027/DSA/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
 |  |
@@ -428,4 +432,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aryan-main027/DSA/tree/master/0005-longest-palindromic-substring) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/aryan-main027/DSA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
